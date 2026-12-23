@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文自查"
+  short_description: "从论文 PDF 与 GitHub 开展单篇、批量和跨论文核查"
+  default_prompt: "请用 $paper-audit 核查 Published_Papers 中的论文并生成中文证据报告。"
